@@ -33,7 +33,7 @@
     "@nuxt/test-utils": "^4.0.3",
     "@vitejs/plugin-vue": "^5.2.0",
     "@vue/test-utils": "^2.4.6",
-    "cypress": "^15.18.1",
+    "cypress": "^15.21.2",
     "happy-dom": "^20.10.6",
     "sass": "^1.49.0",
     "vite-svg-loader": "^5.1.0",

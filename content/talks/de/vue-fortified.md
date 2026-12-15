@@ -8,6 +8,7 @@ author:
 tags:
 - VueJS Nation 2024
 - CityJS London 2024
+- Connect.Tech 2024
 otherLanguages:
 - locale: en
   name: english
@@ -31,12 +32,16 @@ media:
 ---
 ::
 
-## Recording
+## Aufzeichnungen
 
 ::media-grid
 ---
 media:
   - name: "VueJS Nation 2024"
     url: "https://www.youtube-nocookie.com/embed/l4U6zQAEckw"
+  - name: "CityJS London 2024"
+    url: "https://www.youtube-nocookie.com/embed/9DxVv9dOFfU"
+  - name: "Connect.Tech 2024"
+    url: "https://www.youtube-nocookie.com/embed/bP3xRjKgqOc"
 ---
 ::

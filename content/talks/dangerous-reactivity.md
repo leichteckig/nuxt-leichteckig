@@ -8,8 +8,10 @@ author:
 tags:
 - NDC Copenhagen 2026
 - WeAreDevelopers World Congress 2026
+- Geek Gathering 2026
 - React Advanced London 2026
 - SymfonyCon Warsaw 2026
+- SymfonyOnline January 2027
 otherLanguages:
 - locale: de
   name: german

@@ -27,3 +27,13 @@ media:
     url: "https://speakerdeck.com/leichteckig/you-shall-not-pass-a-short-story-of-customizable-login-experiences"
 ---
 ::
+
+## Recording
+
+::media-grid
+---
+media:
+  - name: "CityJS Athens 2024"
+    url: "https://www.youtube-nocookie.com/embed/Mc-COKHQiqo"
+---
+::

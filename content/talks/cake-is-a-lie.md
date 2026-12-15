@@ -8,8 +8,10 @@ author:
 tags:
 - WeAreDevelopers World Congress 2025
 - KCDC 2025
+- Nordic.js 2025
 - React Summit US 2025
 - React Advanced 2025
+- ConFoo Montreal 2026
 - React Paris 2026
 - JNation 2026
 - enterJS 2026
@@ -49,5 +51,7 @@ media:
     url: "https://www.youtube-nocookie.com/embed/dRM3xTvxdhg"
   - name: "BeJS"
     url: "https://www.youtube-nocookie.com/embed/9SC0y5ngLsE"
+  - name: "Frontend Nation 2025"
+    url: "https://www.youtube-nocookie.com/embed/18cUMs24jM4"
 ---
 ::
