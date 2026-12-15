@@ -7,6 +7,8 @@ author:
   image: https://avatars.githubusercontent.com/u/29896429?s=120&v=4
 tags:
 - VueJS Amsterdam 2024
+- VueJS Live 2024
+- vuejs.de Conf 2024
 otherLanguages:
 - locale: de
   name: german
@@ -29,5 +31,15 @@ media:
   - name: "Slides"
     description: "You can find the slides of the talk on speakerdeck"
     url: "https://speakerdeck.com/leichteckig/who-are-vue-authn-in-vue-the-important-parts"
+---
+::
+
+## Recording
+
+::media-grid
+---
+media:
+  - name: "VueJS Amsterdam 2024"
+    url: "https://www.youtube-nocookie.com/embed/lJFdk53TEKw"
 ---
 ::

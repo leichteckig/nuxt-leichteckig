@@ -8,6 +8,7 @@ author:
 tags:
 - JSNation US 2024
 - Vue.js Nation 2025
+- ConFoo Montreal 2026
 otherLanguages:
 - locale: de
   name: german

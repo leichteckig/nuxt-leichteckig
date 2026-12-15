@@ -12,6 +12,8 @@ tags:
 - VueJS Amsterdam 2022
 - EnterJS 2022
 - Developer Week 2022
+- SymfonyCon Online 2024
+- WeAreDevelopers World Congress 2024
 otherLanguages:
 - locale: de
   name: german
@@ -48,5 +50,7 @@ media:
     url: "https://www.youtube-nocookie.com/embed/N5P5enWKVkM"
   - name: "Front-End Test Fest"
     url: "https://www.youtube-nocookie.com/embed/uvJwWQLaVqU"
+  - name: "NAVIGATE Kongress"
+    url: "https://www.youtube-nocookie.com/embed/TLGnav6s6cQ"
 ---
 ::

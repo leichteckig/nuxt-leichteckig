@@ -9,6 +9,7 @@ tags:
 - SymfonyWorld Germany 2021
 - CypressDE Meetup 2021
 - WeAreDevelopers JavaScript Congress 2021
+- TECH(K)NOWDAY 2022
 - Developer Week 2022
 - VueJS Nation 2023
 - WeAreDevelopers VueJS Day 2023

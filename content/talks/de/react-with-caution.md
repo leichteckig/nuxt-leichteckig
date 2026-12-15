@@ -36,5 +36,7 @@ media:
 media:
   - name: "React Miami 2026"
     url: "https://www.youtube-nocookie.com/embed/qFd9sT9Bogw"
+  - name: "React Miami 2026 (ASL)"
+    url: "https://www.youtube-nocookie.com/embed/eQXeUD7ariI"
 ---
 ::
