@@ -14,6 +14,7 @@ tags:
 - ConFoo Montreal 2026
 - React Paris 2026
 - JNation 2026
+- Future Frontend 2026
 - enterJS 2026
 otherLanguages:
 - locale: en
