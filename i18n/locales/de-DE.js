@@ -134,7 +134,7 @@ export default {
   "kitContactTitle": "Kontakt",
   "kitContactIntro": "Du möchtest mich bei Deinem Event dabei haben oder brauchst etwas, das hier fehlt? Lass uns sprechen.",
   "imprintTitle": "Impressum",
-  "imprintSubtitle": "Angaben gemäß § 5 TMG",
+  "imprintSubtitle": "Angaben gemäß § 5 DDG",
   "imprintAddressName": "Ramona Schwering",
   "imprintAddressStreet": "Ludwigstraße 14",
   "imprintAddressCity": "42105 Wuppertal",
