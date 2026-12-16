@@ -209,7 +209,7 @@ export default {
   "privacyImagesTitle": "Images from external servers",
   "privacyImagesText": "Some blog articles are republished from other platforms where they first appeared (e.g. dev.to, the Auth0 blog, Smashing Magazine). Some images in these articles are loaded directly from the servers of those platforms or their service providers (e.g. Amazon Web Services, Contentful). Your IP address is transmitted to the respective server, as the images could not be delivered to your browser otherwise. The legal basis is my legitimate interest in showing the articles in full (Art. 6(1)(f) GDPR).",
   "privacySocialTitle": "Links to social networks",
-  "privacySocialText1": "This website links to my profiles on social networks. These are plain links, not plugins: no data is sent to the networks when you visit this website. Only when you follow a link does the privacy policy of the respective provider apply.",
+  "privacySocialText1": "This website links to my profiles on social networks using plain links rather than plugins. The links themselves do not send data to the networks until you follow them. Some author avatars are loaded directly from GitHub's servers, transmitting your IP address to GitHub when the images load. The privacy policy of the respective provider applies to these requests.",
   "privacySocialText2": "The providers may process their users' data outside the EU and for market research and advertising purposes. Requests for information and other data subject rights are best asserted directly with the providers, as only they have access to this data. If you still need help, feel free to contact me.",
   "privacySocialProviders": "Linked networks:",
   "privacySocialBluesky": "Bluesky Social, PBC, San Francisco, USA",
