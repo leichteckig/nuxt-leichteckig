@@ -51,18 +51,37 @@ describe('MediaGrid component', () => {
     expect(link.attributes('rel')).toBe('noopener');
   });
 
-  it('should render youtube video', async () => {
+  it('should not load youtube before consent', async () => {
     const wrapper = await mountSuspended(MediaGrid, {
       props: {
         media: [{
           name: 'SCD\'21',
-          url: 'https://www.youtube.com/embed/sxvQoWF4KS0'
+          url: 'https://www.youtube-nocookie.com/embed/sxvQoWF4KS0?start=15'
         }]
       }
     });
 
     expect(wrapper.find('.media-grid h3').text()).toBe('SCD\'21');
+    expect(wrapper.find('.media-grid iframe').exists()).toBe(false);
+    expect(wrapper.find('[data-cy=YoutubeConsent]').exists()).toBe(true);
+    expect(wrapper.find('.media-grid__consent-external').attributes('href'))
+      .toBe('https://www.youtube.com/watch?v=sxvQoWF4KS0&t=15s');
+  });
+
+  it('should load youtube video after click', async () => {
+    const wrapper = await mountSuspended(MediaGrid, {
+      props: {
+        media: [{
+          name: 'SCD\'21',
+          url: 'https://www.youtube-nocookie.com/embed/sxvQoWF4KS0?start=15'
+        }]
+      }
+    });
+
+    await wrapper.find('[data-cy=LoadVideo]').trigger('click');
+
+    expect(wrapper.find('[data-cy=YoutubeConsent]').exists()).toBe(false);
     expect(wrapper.find('.media-grid iframe').attributes().src)
-      .toBe('https://www.youtube.com/embed/sxvQoWF4KS0');
+      .toBe('https://www.youtube-nocookie.com/embed/sxvQoWF4KS0?start=15&autoplay=1');
   });
 });

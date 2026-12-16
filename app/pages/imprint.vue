@@ -20,6 +20,15 @@
         </p>
       </section>
       <section>
+        <h2>{{ $t('imprintMstvTitle') }}</h2>
+        <p>
+          {{ $t('imprintAddressName') }}<br>
+          {{ $t('imprintAddressStreet') }}<br>
+          {{ $t('imprintAddressCity') }}<br>
+          {{ $t('imprintAddressCounty') }}
+        </p>
+      </section>
+      <section>
         <h2>{{ $t('faDisclaimer') }}</h2>
         <h3>{{ $t('faDisclaimerTitle') }}</h3>
         <p>
@@ -32,8 +41,10 @@
 </template>
 
 <script setup>
+const { t } = useI18n()
+
 useHead({
-  title: 'Imprint and contact',
+  title: () => t('imprintTitle'),
   meta: [
     { name: 'robots', content: 'noindex' },
     {
