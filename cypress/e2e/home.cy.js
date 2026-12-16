@@ -55,6 +55,6 @@ describe('Check Home page', () => {
     cy.get('[data-cy=Footer]').scrollIntoView();
     cy.get('[data-cy=Footer]').should('be.visible');
     cy.get('[data-cy=NavToDP]').click();
-    cy.contains('[data-cy=Title]', 'Privacy Notice').should('be.visible');
+    cy.contains('[data-cy=Title]', 'Privacy Policy').should('be.visible');
   });
 });

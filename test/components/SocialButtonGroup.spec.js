@@ -17,7 +17,7 @@ describe('SocialButtonGroup component', () => {
     const wrapper = mount(SocialButtonGroup);
     const link = wrapper.find('.button-item a');
 
-    expect(link.attributes('href')).toBe('https://twitter.com/leichteckig');
+    expect(link.attributes('href')).toBe('https://bsky.app/profile/leichteckig.bsky.social');
     expect(link.attributes('target')).toBe('_blank');
     expect(link.attributes('rel')).toBe('noopener');
   });
