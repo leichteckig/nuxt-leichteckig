@@ -285,8 +285,17 @@
             <p class="kit__contact-mail">
               <ObfuscatedEmail
                 user="hello"
-                domain="ramona.codes"
+                domain="ramona.dev"
               />
+            </p>
+            <p>
+              <Button
+                :to="localePath('/contact/')"
+                variant="secondary"
+                data-cy="KitContactForm"
+              >
+                {{ $t('contactTitle') }}
+              </Button>
             </p>
             <SocialButtonGroup />
           </div>

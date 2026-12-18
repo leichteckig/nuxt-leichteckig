@@ -13,9 +13,13 @@
         <p>
           {{ $t('imprintContactMail') }}<ObfuscatedEmail
             user="hello"
-            domain="ramona.codes"
+            domain="ramona.dev"
             plain-fallback
           /><br>
+          {{ $t('imprintContactForm') }}<NuxtLink
+            :to="localePath('/contact/')"
+            data-cy="ImprintContactForm"
+          >{{ $t('imprintContactFormLink') }}</NuxtLink><br>
           {{ $t('imprintSource') }}<br>
         </p>
       </section>
@@ -41,6 +45,7 @@
 </template>
 
 <script setup>
+const localePath = useLocalePath()
 const { t } = useI18n()
 
 useHead({

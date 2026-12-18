@@ -104,7 +104,7 @@ export default defineNuxtConfig({
   robots: {
     // Republished/syndicated articles (canonical points to the original) are
     // kept out of the index via their slug prefix: smashing-, auth0-, devto-.
-    disallow: ['*/smashing-', '*/auth0-', '*/devto-', '/imprint', '/privacy']
+    disallow: ['*/smashing-', '*/auth0-', '*/devto-', '/imprint', '/privacy', '/contact/thanks']
   },
 
   googleFonts: {

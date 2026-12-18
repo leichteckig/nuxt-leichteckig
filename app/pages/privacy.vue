@@ -34,7 +34,7 @@
         <p>
           {{ $t('imprintContactMail') }}<ObfuscatedEmail
             user="hello"
-            domain="ramona.codes"
+            domain="ramona.dev"
             plain-fallback
           /><br>
           {{ $t('privacyResponsibleImprint') }}
@@ -124,6 +124,7 @@
           {{ $t('privacyContactTitle') }}
         </h2>
         <p>{{ $t('privacyContactText') }}</p>
+        <p>{{ $t('privacyContactFormText') }}</p>
 
         <h2 id="fonts">
           {{ $t('privacyFontsTitle') }}

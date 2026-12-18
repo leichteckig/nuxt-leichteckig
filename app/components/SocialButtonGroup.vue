@@ -15,6 +15,16 @@
           <component :is="icons[icon.name]" />
         </a>
       </li>
+      <!-- Internal link to the contact form: same tab, localized -->
+      <li class="button-item">
+        <NuxtLink
+          :to="localePath('/contact/')"
+          :aria-label="$t('contactTitle')"
+          data-cy="SocialContact"
+        >
+          <IconEnvelope />
+        </NuxtLink>
+      </li>
     </ul>
   </section>
 </template>
@@ -24,6 +34,9 @@ import IconTwitter from '~/assets/icons/twitter.svg'
 import IconGithub from '~/assets/icons/github.svg'
 import IconLinkedin from '~/assets/icons/linkedin.svg'
 import IconBluesky from '~/assets/icons/bluesky.svg'
+import IconEnvelope from '~/assets/icons/envelope.svg'
+
+const localePath = useLocalePath()
 
 const icons = {
   twitter: IconTwitter,
